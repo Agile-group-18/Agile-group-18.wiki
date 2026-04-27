@@ -17,11 +17,11 @@ The system shall provide an interactive map interface that displays the real-tim
 
 **User Story:** As a user, I want to be able to search for a product and see suggested keywords for my search.
 
-#### **5. Register formula and a database for user profiles
+#### **5. Register formula and a database for user profiles ** 🔗 **Issue:** [#7](https://github.com/Agile-group-18/Agile-group-18/issues/7)
 
 **User Story:** As a user, I want to be able to create an account so that I can report full bins
 
-#### **6. Log in interface and authentication logic
+#### **6. Log in interface and authentication logic ** 🔗 **Issue:** [#7](https://github.com/Agile-group-18/Agile-group-18/issues/7)
 
 **User Story:** As a user, I want to a to be able to log in to my account so that i can report full bins
 
