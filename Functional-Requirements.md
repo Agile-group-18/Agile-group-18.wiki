@@ -13,7 +13,9 @@ The system shall provide an interactive map interface that displays the real-tim
 
 **User Story:** As a user, I want to see recycling stations' current status reports submitted by others, so that I know exactly what to expect when planning my waste disposal.
 
+#### **4. Search Waste Products and View Categories** 🔗 **Issue:** [#7](https://github.com/Agile-group-18/Agile-group-18/issues/7)
 
+**User Story:** As a user, I want to be able to seach for a product and see suggested keywords for my search.
 
 
 
