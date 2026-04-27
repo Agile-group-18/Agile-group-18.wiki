@@ -1,7 +1,7 @@
 ### Requirement
 The system shall provide an interactive map interface that displays the real-time status of local recycling stations and allows users to submit their own status observations.
 
-#### **1. Visual Capacity and Litter Indicators** 🔗 **Issue:** #14
+#### **1. Visual Capacity and Litter Indicators** 🔗 **Issue:** `#14`
 
 **User Story:** As a user, I want the map to display recycling station icons in green, yellow, or red based on capacity, along with a specific icon if the station is littered, so that I can instantly see the status of nearby stations.
 
